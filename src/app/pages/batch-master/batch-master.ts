@@ -42,6 +42,7 @@ subscription : Subscription = new Subscription();
          if(result.result){
            alert("Batch created successfully");
            this.loadBatches();
+            // this.newBatchObj = new BatchModel();
          }
          else{
              alert(result.message);
