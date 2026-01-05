@@ -1,0 +1,30 @@
+<div class="parent">
+  <div class="login-card">
+    <h3 class="login-title">Login</h3>
+    <p class="login-title">Please enter your details</p>
+
+    <form>
+      <div class="mb-3">
+        <label class="form-label">Email address</label>
+        <input type="email" class="form-control" [(ngModel)]="loginObj.email" name="email" placeholder="Enter email" required>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Password</label>
+        <input type="password" class="form-control" [(ngModel)]="loginObj.password" name="password" placeholder="Enter password" required>
+      </div>
+
+      <div class="d-grid mb-3">
+        <button type="submit" class="btn btn-login text-white" (click)="onLogin()">
+          Login
+        </button>
+      </div>
+
+      <div class="text-center extra-links">
+        <a href="#">Forgot password?</a><br>
+        <span class="text-muted">Don't have an account?</span>
+        <a href="#"> Sign up</a>
+      </div>
+    </form>
+  </div>
+  </div>
